@@ -1,8 +1,8 @@
 # Diagramas del sistema
 
-Esta sección reúne los diagramas de análisis y diseño del **Gestor de Notas Académicas**. Incluye los diagramas de secuencia de los principales procesos y los diagramas entidad-relación del modelo de datos.
+Esta sección reúne los diagramas de análisis y diseño del **Gestor de Notas Académicas**: diagramas de secuencia de los procesos principales, el diagrama entidad-relación y el diagrama de clases.
 
-> **Nota:** los diagramas de secuencia y entidad-relación sirven como documentación visual del proyecto. Antes de tratarlos como documentación técnica definitiva, contrasta los nombres de métodos, atributos, tablas y relaciones con la implementación actual del backend y el esquema de la base de datos.
+> **Nota:** estos diagramas documentan visualmente el proyecto. Contrasta los nombres de métodos, atributos, tablas y relaciones con la implementación actual del backend y el esquema de la base de datos antes de tratarlos como documentación técnica definitiva.
 
 ## 1. Diagrama de secuencia: autenticación de usuario
 
@@ -46,11 +46,11 @@ Representa las entidades principales de la gestión académica y sus relaciones.
 
 ![Diagrama entidad-relación: gestión académica](images/07-entidad-relacion-gestion-academica.png)
 
-## 8. Diagrama entidad-relación: alternativa del modelo
+## 8. Diagrama de clases
 
-Se conserva esta segunda versión del diagrama entidad-relación como referencia adicional para su comparación y revisión frente a las entidades JPA reales.
+Representa las clases del sistema, sus atributos y operaciones, además de las dependencias entre controladores, servicios, repositorios y entidades del dominio.
 
-![Diagrama entidad-relación: alternativa del modelo](images/08-entidad-relacion-gestion-academica-alternativo.png)
+![Diagrama de clases](images/08-diagrama-de-clases.png)
 
 ---
 

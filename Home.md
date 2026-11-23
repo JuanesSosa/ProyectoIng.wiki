@@ -1,3 +1,5 @@
+# Gestor de Notas Académicas
+
 Bienvenido a la Wiki del proyecto **Gestor de Notas Académicas**, una aplicación web fullstack diseñada para facilitar la administración, el registro y la consulta de calificaciones académicas.
 
 ## Navegación de la Wiki
@@ -28,6 +30,11 @@ Información sobre las pruebas del backend y frontend.
 
 ### I. Prioridades y trabajo futuro
 Aspectos pendientes y posibles mejoras del sistema.
+
+### J. Gestión del proyecto
+- [Cronograma del proyecto](Cronograma)
+- [Gestión de riesgos](Gestion-de-riesgos)
+- [Gestión de configuración](Gestion-de-configuracion)
 
 ---
 
@@ -60,4 +67,4 @@ Esta Wiki reúne la información necesaria para comprender el funcionamiento del
 
 **Proyecto académico:** Gestor de Notas Académicas  
 **Área:** Ingeniería de Sistemas  
-**Repositorio:** [[ProyectoIng en GitHub](https://github.com/JuanesSosa/ProyectoIng)](https://github.com/JuanesSosa/ProyectoIng)
+**Repositorio:** [ProyectoIng en GitHub](https://github.com/JuanesSosa/ProyectoIng)
